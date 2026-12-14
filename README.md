@@ -4,7 +4,7 @@
 
 :woman_student: I am an ethusiastic learner and am pursuing my undergradute in Information Technology <br>
 :computer: I am passionate about software development engineering and love exploring different areas of technology <br>
-🌏 To know more about me, visit my <a href="https://portfolios.talentsprint.com/~sonal_k/">website</a> <br>
+🌏 To know more about me, visit my <a href="https://sonalsk.github.io">website</a> <br>
 
 ![Sonal Kushwaha's github stats](https://github-readme-stats.vercel.app/api?username=sonalsk&show_icons=true&theme=radical)
 
